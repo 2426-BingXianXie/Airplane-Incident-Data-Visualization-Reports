@@ -1,8 +1,7 @@
-Aircraft Incidents Analysis System
+# Aircraft Incidents Analysis System
 A comprehensive database solution for analyzing aircraft safety incidents with normalized 3NF schema design, optimized ETL pipelines, and advanced business logic implementation. Built as part of CS3200 Database Design coursework at Northeastern University.
-Authors: BingXian Xie | TianYou Lyu
-Semester: Summer 1 2025
-Course: CS3200 - Database Design
+
+### Authors: BingXian Xie | TianYou Lyu
 Project Overview
 This system processes and analyzes aircraft incident data from a dataset containing thousands of safety reports. The database architecture emphasizes data normalization, referential integrity, and efficient batch processing to handle large-scale aviation safety data for temporal trend analysis, airline performance evaluation, and severity classification.
 Key Capabilities
